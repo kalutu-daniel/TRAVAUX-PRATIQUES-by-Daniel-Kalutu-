@@ -1,7 +1,7 @@
 # Nom et Prenom 
 nom = str(input("Tapez votre nom : "))
 postnom = str(input("Tapez votre postnom : "))
-# Notes
+# Notes et verification des notes 
 note_1 = float(input("Tapez votre première note : "))
 note_2 = float(input("Tapez votre deuxième note : "))
 note_3 = float(input("Tapez votre troisième note : "))
